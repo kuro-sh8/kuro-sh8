@@ -1,6 +1,6 @@
-### Hello, I'm kuro-sh8 👋
+### Hello, I'm Alya Kurniawan 👋
 
-Building small, focused libraries and the occasional CLI — one commit at a time. Based in Krajan Rejosari.
+Building small, focused libraries and the occasional CLI — one commit at a time. Based in Krajan Rejosari, Indonesia.
 
 <table>
   <tr>
@@ -12,9 +12,9 @@ Building small, focused libraries and the occasional CLI — one commit at a tim
         <li>📚 Currently reading whatever the docs link to</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/FastAPI-f472b6?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Pydantic-f472b6?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-        <img src="https://img.shields.io/badge/SQLModel-f472b6?style=for-the-badge&logoColor=white" alt="SQLModel" />
+        <img src="https://img.shields.io/badge/FastAPI-d3cb5b?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Pydantic-d3cb5b?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/SQLModel-d3cb5b?style=for-the-badge&logoColor=white" alt="SQLModel" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -26,15 +26,15 @@ Building small, focused libraries and the occasional CLI — one commit at a tim
 
 **Currently**
 
-- ⚙️ making CI faster by a minute
-- 🔍 chasing a flaky test
+- 🍜 hunting for the best noodles nearby
 - 🍵 tea, then try again
+- 🎨 tweaking a colour nobody notices
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/kuro-sh8?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/kuro-sh8"><img src="https://img.shields.io/badge/GitHub-@kuro--sh8-f472b6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/kuro-sh8"><img src="https://img.shields.io/badge/GitHub-@kuro--sh8-d3cb5b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Good to see you here — issues and pull requests are always welcome.</sub>
